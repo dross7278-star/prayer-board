@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>PrayerSpace — A place for every prayer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="PrayerSpace home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Prayer<span class="brand-accent">Space</span><small>A PLACE FOR EVERY PRAYER</small></span>
+      </a>
+      <div class="header-right"><span class="demo-badge"><span></span> DEMO EXPERIENCE</span><span class="avatar" aria-hidden="true">G</span></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-label">YOUR SPACE</div>
+      <h2>Prayer boards</h2>
+      <p class="side-intro">A little space to bring your prayers together.</p>
+      <nav id="board-nav" class="board-nav" aria-label="Prayer boards"></nav>
+      <div class="sidebar-note">
+        <span class="note-icon" aria-hidden="true">♡</span>
+        <p>Where two or three gather in my name, there am I with them.</p>
+        <small>MATTHEW 18:20 · KJV</small>
+      </div>
+      <p class="sidebar-footer">Made with faith &amp; a little love <span>♡</span></p>
+    </aside>
+
+    <div class="content">
+      <div class="mobile-board-select">
+        <label for="mobile-board">YOUR PRAYER BOARD</label>
+        <select id="mobile-board"></select>
+      </div>
+      <div class="topline"><span id="breadcrumb">MY PERSONAL BOARD</span><span>YOUR SPACE FOR PRAYER &amp; PRAISE</span></div>
+
+      <section class="hero" aria-labelledby="theme-title">
+        <div class="hero-decoration decoration-one"></div><div class="hero-decoration decoration-two"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="sparkle">✦</span> A PLACE TO GATHER IN FAITH</div>
+          <h1 id="theme-title">BUILD</h1>
+          <p id="theme-subtitle" class="hero-subtitle">Brick by Brick, Prayer by Prayer</p>
+          <p class="hero-verse">“Except the Lord build the house, they labour in vain that build it.” <span>— PSALM 127:1, KJV</span></p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="art-rays">✳</div><div class="arch arch-outer"><div class="arch arch-inner"><span>✝</span></div></div><div class="art-ground"></div></div>
+        <div class="theme-control"><label for="theme-select">BOARD THEME</label><select id="theme-select"></select></div>
+      </section>
+
+      <section class="welcome-row">
+        <div><p class="section-kicker">WELCOME TO YOUR PRAYER BOARD</p><h2>Every prayer has a place<span class="heading-dot">.</span></h2><p class="muted">A space to lift one another up and celebrate what God has done.</p></div>
+        <div class="stats"><div><strong id="active-count">0</strong><span>ACTIVE PRAYERS</span></div><div class="stat-divider"></div><div><strong id="answered-count">0</strong><span>ANSWERED PRAYERS</span></div></div>
+      </section>
+
+      <div class="demo-notice"><span aria-hidden="true">ⓘ</span><p><strong>A little note about this demo.</strong> Please use fictional or already generalized requests only. This demo does not provide privacy screening or secure storage.</p></div>
+
+      <div class="workspace">
+        <section class="form-panel" aria-labelledby="form-title">
+          <div class="panel-top"><span class="panel-icon" aria-hidden="true">✧</span><div><h2 id="form-title">Add a prayer</h2><p>Share what’s on your heart.</p></div></div>
+          <form id="prayer-form">
+            <label for="category">PRAYER CATEGORY</label>
+            <select id="category" required>
+              <option>Health &amp; Healing</option><option>Family</option><option>Finances</option><option>Career &amp; Business</option><option>Faith &amp; Spiritual Growth</option><option>Relationships</option><option>Other</option>
+            </select>
+            <label for="request">GENERALIZED PRAYER REQUEST</label>
+            <textarea id="request" rows="5" maxlength="250" placeholder="Write a short, generalized prayer request..." required></textarea>
+            <div class="input-hint"><span>Keep it general and to 25 words or fewer.</span><span id="word-count">0 / 25</span></div>
+            <label class="check-row"><input id="anonymous" type="checkbox"><span>Submit anonymously <small>Demo label only</small></span></label>
+            <label class="check-row confirmation"><input id="confirm" type="checkbox" required><span>I confirm this request contains no names or identifying details.</span></label>
+            <p id="form-error" class="form-error" role="alert"></p>
+            <button type="submit" class="primary-button"><span>＋</span> Add prayer card</button>
+          </form>
+          <div class="form-footer"><span aria-hidden="true">♡</span> Every prayer matters.</div>
+        </section>
+
+        <div class="wall-column">
+          <section aria-labelledby="wall-title">
+            <div class="section-header"><div><p class="section-kicker">LIFTING EACH OTHER UP</p><h2 id="wall-title">The prayer wall <span>✦</span></h2><p class="muted">Join in prayer for these intentions.</p></div><span class="wall-count" id="wall-count"></span></div>
+            <div class="cards" id="prayer-cards"></div>
+          </section>
+          <section class="answered-section" aria-labelledby="answered-title">
+            <div class="section-header"><div><p class="section-kicker">A REASON TO REJOICE</p><h2 id="answered-title">Look What God Built! <span>✦</span></h2><p class="muted">Celebrating prayers and moments of gratitude.</p></div><span class="answered-icon" aria-hidden="true">✧</span></div>
+            <div id="answered-cards" class="answered-cards"></div>
+          </section>
+        </div>
+      </div>
+      <footer>PrayerSpace <span>✦</span> A place for every prayer. <span class="footer-end">A DEMO MADE WITH FAITH</span></footer>
+    </div>
+  </main>
+</body>
+</html>
